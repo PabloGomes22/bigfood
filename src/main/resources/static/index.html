@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigFood</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-wrap">
+
+        <!-- Card de Login -->
+        <div class="login-card" id="card-login">
+            <div class="logo">
+                <span class="logo-nome">BigFood</span>
+            </div>
+            <h2>Bem-vindo de volta!</h2>
+            <p>Faça login para continuar</p>
+            <label>Nome de usuário</label>
+            <input type="text" id="usuario" placeholder="Seu nome de usuário">
+            <label>E-mail</label>
+            <input type="email" id="email" placeholder="seu@email.com">
+            <label>Senha</label>
+            <div class="senha-wrap">
+                <input type="password" id="senha" placeholder="••••••••">
+                <button type="button" id="olhinho">👁️</button>
+            </div>
+            <p id="mensagem-erro" class="erro"></p>
+            <button class="bnt-login" id="btn-entrar">Entrar</button>
+            <div class="divider">ou</div>
+            <button class="bnt-cadastro" id="btn-ir-cadastro">Criar uma conta</button>
+        </div>
+
+        <!-- Card de Cadastro (oculto inicialmente) -->
+        <div class="login-card" id="card-cadastro" style="display:none;">
+            <div class="logo">
+                <span class="logo-nome">IFood</span>
+            </div>
+            <h2>Criar conta</h2>
+            <p>Preencha os dados para se cadastrar</p>
+            <label>Nome de usuário</label>
+            <input type="text" id="cad-usuario" placeholder="Seu nome de usuário">
+            <label>E-mail</label>
+            <input type="email" id="cad-email" placeholder="seu@email.com">
+            <label>Senha</label>
+            <input type="password" id="cad-senha" placeholder="••••••••">
+            <p id="cad-mensagem" class="erro"></p>
+            <button class="bnt-login" id="btn-cadastrar">Cadastrar</button>
+            <div class="divider">ou</div>
+            <button class="bnt-cadastro" id="btn-voltar-login">Já tenho conta</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
